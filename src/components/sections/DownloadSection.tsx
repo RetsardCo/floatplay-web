@@ -54,6 +54,7 @@ export const DownloadSection: React.FC = () => {
             <div className="mt-6 flex flex-wrap items-center gap-3">
               <a
                 href={RELEASE.downloadUrl}
+                download={RELEASE.fileName}
                 className="inline-flex h-11 items-center gap-2 rounded-full bg-[#2CE5C5] px-6 text-sm font-semibold text-[#0B151A] shadow-lg shadow-[#2CE5C5]/15 transition-colors hover:bg-[#52F0D4]"
               >
                 <Download className="h-4 w-4" />
@@ -61,13 +62,21 @@ export const DownloadSection: React.FC = () => {
               </a>
 
               <a
+                href={RELEASE.releaseDownloadUrl}
+                className="inline-flex h-11 items-center gap-1.5 rounded-full border border-[#333B52] bg-[#151822] px-5 text-sm font-medium text-[#F0F3FA] hover:border-[#2CE5C5]/60"
+              >
+                <span>GitHub Releases Mirror</span>
+                <ExternalLink className="h-3.5 w-3.5 text-[#A8B4CD]" />
+              </a>
+
+              <a
                 href={RELEASE.releaseUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex h-11 items-center gap-1.5 rounded-full border border-[#333B52] bg-[#151822] px-5 text-sm font-medium text-[#F0F3FA] hover:border-[#2CE5C5]/60"
+                className="inline-flex h-11 items-center gap-1.5 rounded-full border border-[#333B52] bg-[#151822] px-4 text-sm font-medium text-[#A8B4CD] hover:border-[#2CE5C5]/60 hover:text-[#F0F3FA]"
               >
-                <span>GitHub Release Notes</span>
-                <ExternalLink className="h-3.5 w-3.5 text-[#A8B4CD]" />
+                <span>Release Notes</span>
+                <ExternalLink className="h-3.5 w-3.5" />
               </a>
             </div>
 

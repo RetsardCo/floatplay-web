@@ -57,6 +57,7 @@ export const Navbar: React.FC = () => {
           </a>
           <a
             href={RELEASE.downloadUrl}
+            download={RELEASE.fileName}
             className="inline-flex h-8 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full bg-[#2CE5C5] px-3.5 text-xs font-semibold text-[#0B151A] transition-colors hover:bg-[#52F0D4]"
           >
             <Download className="h-3.5 w-3.5" />

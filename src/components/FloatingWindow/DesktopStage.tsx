@@ -131,6 +131,7 @@ export const DesktopStage: React.FC<DesktopStageProps> = ({
         <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
           <a
             href={RELEASE.downloadUrl}
+            download={RELEASE.fileName}
             className="inline-flex h-11 items-center gap-2 rounded-full bg-[#2CE5C5] px-6 text-sm font-semibold text-[#0B151A] shadow-lg shadow-[#2CE5C5]/15 transition-colors hover:bg-[#52F0D4]"
           >
             <Download className="h-4 w-4" />

@@ -34,9 +34,9 @@ export const RELEASE = {
   idleCpuLabel: '0%',
   platform: 'Windows 10 / 11 (x64)',
   sha256: '9A93EE0B801ACE38E2CC26C141B6EC16C3A5C9A538959AA667343F3A084E8DCA',
-  // Option A (Recommended): Direct 1-click download from GitHub Releases (unlimited bandwidth).
-  // Option B: If mirrored inside public/downloads/, switch downloadUrl to assetUrl('downloads/floatplay-v0.2.1-windows-x64.exe').
-  downloadUrl:
+  // Option B: Hosted directly on GitHub Pages under /downloads/ (~1.27 MiB)
+  downloadUrl: assetUrl('downloads/floatplay-v0.2.1-windows-x64.exe'),
+  releaseDownloadUrl:
     'https://github.com/RetsardCo/floatplay/releases/download/v0.2.1/floatplay-v0.2.1-windows-x64.exe',
   repoUrl: 'https://github.com/RetsardCo/floatplay',
   releaseUrl: 'https://github.com/RetsardCo/floatplay/releases/tag/v0.2.1',

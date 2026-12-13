@@ -1,0 +1,102 @@
+[
+  {
+    "id": "runner-play",
+    "file": "runner-play.webp",
+    "game": "runner",
+    "title": "Cat Runner \u00b7 Dusk Skyline",
+    "caption": "520\u00d7180 logical canvas \u00b7 1.5\u00d7 HiDPI capture \u00b7 Chimney + succulent + drone obstacles",
+    "dims": "520\u00d7180",
+    "pixelWidth": 780,
+    "pixelHeight": 270
+  },
+  {
+    "id": "runner-ghost",
+    "file": "runner-ghost.webp",
+    "game": "runner",
+    "title": "Ghost Mode \u00b7 45% Click-Through",
+    "caption": "WS_EX_TRANSPARENT + layered alpha \u00b7 Input passes straight to underlying apps",
+    "dims": "520\u00d7180",
+    "pixelWidth": 780,
+    "pixelHeight": 270
+  },
+  {
+    "id": "puzzle-4x4",
+    "file": "puzzle-4x4.webp",
+    "game": "puzzle",
+    "title": "Sliding Puzzle \u00b7 4\u00d74 Nature Grid",
+    "caption": "376\u00d7436 logical canvas \u00b7 Bundled JPEG decoded via zune-jpeg",
+    "dims": "376\u00d7436",
+    "pixelWidth": 564,
+    "pixelHeight": 654
+  },
+  {
+    "id": "puzzle-peek",
+    "file": "puzzle-peek.webp",
+    "game": "puzzle",
+    "title": "Sliding Puzzle \u00b7 Peek Overlay",
+    "caption": "Hold Peek to reveal the full reference scene without resetting timer or moves",
+    "dims": "376\u00d7436",
+    "pixelWidth": 564,
+    "pixelHeight": 654
+  },
+  {
+    "id": "puzzle-drop",
+    "file": "puzzle-drop.webp",
+    "game": "puzzle",
+    "title": "Sliding Puzzle \u00b7 Custom Image Drop",
+    "caption": "Out-of-process image picker & drag-and-drop import with zero DLL retention",
+    "dims": "376\u00d7436",
+    "pixelWidth": 564,
+    "pixelHeight": 654
+  },
+  {
+    "id": "merge-play",
+    "file": "merge-play.webp",
+    "game": "merge",
+    "title": "2048 Merge \u00b7 Live Board",
+    "caption": "Smooth tile slides, single-step Undo, and persistent BEST score",
+    "dims": "376\u00d7436",
+    "pixelWidth": 564,
+    "pixelHeight": 654
+  },
+  {
+    "id": "merge-2048",
+    "file": "merge-2048.webp",
+    "game": "merge",
+    "title": "2048 Merge \u00b7 Victory Tile",
+    "caption": "Green #28C840 milestone badge with option to continue pushing past 2048",
+    "dims": "376\u00d7436",
+    "pixelWidth": 564,
+    "pixelHeight": 654
+  },
+  {
+    "id": "chess-ai",
+    "file": "chess-ai.webp",
+    "game": "chess",
+    "title": "Chess \u00b7 Pure-Rust vs AI",
+    "caption": "Easy / Med / Hard search with 39-line classical opening book",
+    "dims": "376\u00d7436",
+    "pixelWidth": 564,
+    "pixelHeight": 654
+  },
+  {
+    "id": "chess-promo",
+    "file": "chess-promo.webp",
+    "game": "chess",
+    "title": "Chess \u00b7 Promotion Selector",
+    "caption": "Queen, Rook, Bishop, or Knight chooser overlay directly on the board",
+    "dims": "376\u00d7436",
+    "pixelWidth": 564,
+    "pixelHeight": 654
+  },
+  {
+    "id": "chess-mate",
+    "file": "chess-mate.webp",
+    "game": "chess",
+    "title": "Chess \u00b7 100 Mate Puzzles (M1\u2013M3)",
+    "caption": "v0.2.1 play-out mode with smart defender replies, Undo (Z), Retry (R), Hint (H)",
+    "dims": "376\u00d7436",
+    "pixelWidth": 564,
+    "pixelHeight": 654
+  }
+]

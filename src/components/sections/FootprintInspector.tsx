@@ -68,8 +68,10 @@ export const FootprintInspector: React.FC = () => {
               </h3>
               <p className="mt-2.5 text-sm leading-relaxed text-[#A8B4CD]">
                 Closing the window hides it to the Windows notification area instead of running a
-                background browser renderer. The software framebuffer, decoded puzzle tiles, and
-                event loop pause until{' '}
+                background browser renderer. Start with Windows is enabled by default so FloatPlay
+                boots quietly in the tray at ~3 MB RAM and 0% idle CPU (toggleable off anytime in
+                the tray menu). The software framebuffer, decoded puzzle tiles, and event loop pause
+                until{' '}
                 <kbd className="rounded bg-[#292F42] px-1.5 py-0.5 font-mono text-xs text-[#F0F3FA]">
                   Ctrl+Alt+G
                 </kbd>{' '}
@@ -100,7 +102,7 @@ export const FootprintInspector: React.FC = () => {
 
               <div>
                 <div className="flex justify-between text-xs">
-                  <span className="font-semibold text-[#F0F3FA]">FloatPlay v0.2.1 (Tray Hidden)</span>
+                  <span className="font-semibold text-[#F0F3FA]">FloatPlay {RELEASE.tag} (Tray Hidden)</span>
                   <span className="font-mono font-semibold text-[#2CE5C5]">~3 MB RAM</span>
                 </div>
                 <div className="mt-1.5 h-3 w-full overflow-hidden rounded-full bg-[#252B3B]">
@@ -133,7 +135,7 @@ export const FootprintInspector: React.FC = () => {
           <div className="grid gap-6 lg:grid-cols-2 lg:items-center">
             <div>
               <h3 className="font-display text-xl font-semibold text-[#F0F3FA]">
-                1,336,832 bytes ({RELEASE.sizeLabel}) total on disk — zero installers
+                {RELEASE.sizeBytes.toLocaleString()} bytes ({RELEASE.sizeLabel}) total on disk — zero installers
               </h3>
               <p className="mt-2.5 text-sm leading-relaxed text-[#A8B4CD]">
                 Compiled with <code className="font-mono text-[#F0F3FA]">opt-level = &quot;s&quot;</code>,{' '}
@@ -146,7 +148,7 @@ export const FootprintInspector: React.FC = () => {
               <ul className="mt-4 space-y-2 font-mono text-xs text-[#A8B4CD]">
                 <li>· Bundled nature scenes (4 JPEGs): 148,320 bytes (~145 KB)</li>
                 <li>· Embedded Inter Regular + SemiBold subsets: 44,836 bytes (~44 KB)</li>
-                <li>· Rust engine + UI + chess AI + 100 puzzles + ICO: remainder of 1.27 MiB</li>
+                <li>· Rust engine + UI + chess AI + 100 puzzles + ICO: remainder of {RELEASE.sizeLabel}</li>
               </ul>
             </div>
 
@@ -159,9 +161,9 @@ export const FootprintInspector: React.FC = () => {
               <div>
                 <div className="flex justify-between text-xs">
                   <span className="font-semibold text-[#F0F3FA]">
-                    floatplay-v0.2.1-windows-x64.exe
+                    {RELEASE.fileName}
                   </span>
-                  <span className="font-mono font-semibold text-[#2CE5C5]">1.27 MiB</span>
+                  <span className="font-mono font-semibold text-[#2CE5C5]">{RELEASE.sizeLabel}</span>
                 </div>
                 <div className="mt-1.5 h-3 w-full overflow-hidden rounded-full bg-[#252B3B]">
                   <div className="h-full w-[2%] min-w-[8px] rounded-full bg-[#2CE5C5]" />

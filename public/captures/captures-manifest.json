@@ -94,7 +94,7 @@
     "file": "chess-mate.webp",
     "game": "chess",
     "title": "Chess \u00b7 100 Mate Puzzles (M1\u2013M3)",
-    "caption": "v0.2.1 play-out mode with smart defender replies, Undo (Z), Retry (R), Hint (H)",
+    "caption": "Full play-out mode with smart defender replies, Undo (Z), Retry (R), Hint (H)",
     "dims": "376\u00d7436",
     "pixelWidth": 564,
     "pixelHeight": 654

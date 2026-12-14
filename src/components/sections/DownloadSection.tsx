@@ -44,7 +44,9 @@ export const DownloadSection: React.FC = () => {
               <code className="rounded bg-[#151822] px-1.5 py-0.5 font-mono text-xs text-[#F0F3FA]">
                 {RELEASE.fileName}
               </code>{' '}
-              from any folder; state saves automatically to{' '}
+              from any folder; Start with Windows is enabled by default so it boots hidden in the
+              system tray (with persistent opt-out via the tray menu), and state saves automatically
+              to{' '}
               <code className="rounded bg-[#151822] px-1.5 py-0.5 font-mono text-xs text-[#F0F3FA]">
                 %APPDATA%\FloatPlay\state.bin
               </code>

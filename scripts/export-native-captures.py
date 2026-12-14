@@ -104,7 +104,7 @@ CAPTURES = [
         "dest": "chess-mate.webp",
         "game": "chess",
         "title": "Chess · 100 Mate Puzzles (M1–M3)",
-        "caption": "v0.2.1 play-out mode with smart defender replies, Undo (Z), Retry (R), Hint (H)",
+        "caption": "Full play-out mode with smart defender replies, Undo (Z), Retry (R), Hint (H)",
         "dims": "376×436",
     },
 ]

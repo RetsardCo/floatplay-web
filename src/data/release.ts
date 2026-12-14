@@ -25,21 +25,21 @@ export const assetUrl = (relativePath: string): string => {
 
 export const RELEASE = {
   appName: 'FloatPlay',
-  version: '0.2.1',
-  tag: 'v0.2.1',
-  fileName: 'floatplay-v0.2.1-windows-x64.exe',
-  sizeBytes: 1_336_832,
-  sizeLabel: '1.27 MiB',
+  version: '0.2.2',
+  tag: 'v0.2.2',
+  fileName: 'floatplay-v0.2.2-windows-x64.exe',
+  sizeBytes: 1_339_392,
+  sizeLabel: '1.28 MiB',
   hiddenRamLabel: '~3 MB',
   idleCpuLabel: '0%',
   platform: 'Windows 10 / 11 (x64)',
-  sha256: '9A93EE0B801ACE38E2CC26C141B6EC16C3A5C9A538959AA667343F3A084E8DCA',
-  // Option B: Hosted directly on GitHub Pages under /downloads/ (~1.27 MiB)
-  downloadUrl: assetUrl('downloads/floatplay-v0.2.1-windows-x64.exe'),
+  sha256: 'AFBC242AA33C4162594E2E11A8E203F2CF241C8DFB228CB16B674A0B18FE4CDE',
+  // Option B: Hosted directly on GitHub Pages under /downloads/ (~1.28 MiB)
+  downloadUrl: assetUrl('downloads/floatplay-v0.2.2-windows-x64.exe'),
   releaseDownloadUrl:
-    'https://github.com/RetsardCo/floatplay/releases/download/v0.2.1/floatplay-v0.2.1-windows-x64.exe',
+    'https://github.com/RetsardCo/floatplay/releases/download/v0.2.2/floatplay-v0.2.2-windows-x64.exe',
   repoUrl: 'https://github.com/RetsardCo/floatplay',
-  releaseUrl: 'https://github.com/RetsardCo/floatplay/releases/tag/v0.2.1',
+  releaseUrl: 'https://github.com/RetsardCo/floatplay/releases/tag/v0.2.2',
   license: 'Apache-2.0',
   fontLicense: 'SIL OFL 1.1',
 } as const;
@@ -72,8 +72,8 @@ export const RUST_CRATES: CrateDependency[] = [
   {
     name: 'windows-sys',
     version: '0.61',
-    role: 'Win32 Tray & Ghost Mode',
-    detail: 'Registers Ctrl+Alt+G / Ctrl+Alt+T hotkeys, system tray restore, and WS_EX_TRANSPARENT pass-through.',
+    role: 'Win32 Tray, Startup & Ghost Mode',
+    detail: 'Registers Ctrl+Alt+G / Ctrl+Alt+T hotkeys, default-on Windows startup, system tray restore, and WS_EX_TRANSPARENT pass-through.',
   },
 ];
 
@@ -180,7 +180,7 @@ export const NATIVE_CAPTURES: NativeCapture[] = [
     file: 'captures/chess-mate.webp',
     game: 'chess',
     title: 'Chess · Forced Mate Puzzles',
-    caption: 'v0.2.1 bundles 100 M1–M3 puzzles (40 M1, 35 M2, 25 M3) plus custom puzzles.txt loading',
+    caption: 'Bundles 100 M1–M3 puzzles (40 M1, 35 M2, 25 M3) with full play-out mode plus custom puzzles.txt loading',
     dims: '376×436',
     pixelWidth: 564,
     pixelHeight: 654,

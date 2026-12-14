@@ -2,9 +2,9 @@
 
 ## Hero
 
-1.27 MiB Portable Windows Binary · Pure Rust · Zero Electron.
+1.28 MiB Portable Windows Binary · Pure Rust · Zero Electron.
 
-Four offline mini-games in one borderless 1.27 MiB floating window.
+Four offline mini-games in one borderless 1.28 MiB floating window.
 
 Play Cat Runner, Sliding Puzzle, 2048 Merge, and Chess directly in this interactive replica. Drag the window over the workspace notes, enable Ghost Mode to click straight through it, or collapse it to the tray.
 
@@ -34,17 +34,17 @@ Clean 4x4 sliding number merge with FloatPlay's high-contrast tile palette, sing
 
 ### Pure-Rust Chess & Mate Puzzles
 
-Play against Easy, Med, or Hard AI (backed by a 39-line classical opening book), or solve 100 built-in forced mates (40 M1, 35 M2, 25 M3) using v0.2.1 full play-out mode. Add up to 500 custom FEN puzzles in `%APPDATA%\FloatPlay\puzzles.txt`.
+Play against Easy, Med, or Hard AI (backed by a 39-line classical opening book), or solve 100 built-in forced mates (40 M1, 35 M2, 25 M3) using full play-out mode. Add up to 500 custom FEN puzzles in `%APPDATA%\FloatPlay\puzzles.txt`.
 
 ## Resource Footprint
 
 Built to sit quietly in memory until you summon it.
 
-Drops to ~3 MB RAM and 0% idle CPU when closed to tray. Closing the window hides it to the Windows notification area instead of running a background browser renderer. The software framebuffer, decoded puzzle tiles, and event loop pause until `Ctrl+Alt+G` or a tray click restores your exact state.
+Drops to ~3 MB RAM and 0% idle CPU when closed to tray. Closing the window hides it to the Windows notification area instead of running a background browser renderer. Start with Windows is enabled by default so FloatPlay boots quietly in the tray at ~3 MB RAM and 0% idle CPU (toggleable off anytime in the tray menu). The software framebuffer, decoded puzzle tiles, and event loop pause until `Ctrl+Alt+G` or a tray click restores your exact state.
 
 Custom puzzle photo picking runs in a transient `--pick-image` helper process so Windows Shell and WIC DLLs unload completely when the dialog closes.
 
-Compiled with `opt-level = "s"`, `lto = "thin"`, `panic = "abort"`, and stripped symbols. Everything needed for all four games, 100 Mate puzzles, and 4 nature scenes lives inside one standalone executable (`1,336,832` bytes / `1.27 MiB`).
+Compiled with `opt-level = "s"`, `lto = "thin"`, `panic = "abort"`, and stripped symbols. Everything needed for all four games, 100 Mate puzzles, and 4 nature scenes lives inside one standalone executable (`1,339,392` bytes / `1.28 MiB`).
 
 ## Keyboard-First Controls
 
@@ -59,6 +59,6 @@ Every shortcut wired into muscle memory.
 
 Download the standalone Windows binary.
 
-No installer, no Electron runtime, and no network access required after download. Run `floatplay-v0.2.1-windows-x64.exe` from any folder; state saves automatically to `%APPDATA%\FloatPlay\state.bin`.
+No installer, no Electron runtime, and no network access required after download. Run `floatplay-v0.2.2-windows-x64.exe` from any folder; Start with Windows is enabled by default so it boots hidden in the system tray (with persistent opt-out via the tray menu), and state saves automatically to `%APPDATA%\FloatPlay\state.bin`.
 
 Windows SmartScreen note: Because the portable binary is unsigned, Windows may prompt "More info -> Run anyway" on first launch. You can verify the SHA-256 checksum on the right or compile straight from `RetsardCo/floatplay` with `cargo build --release`.

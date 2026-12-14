@@ -25,7 +25,7 @@ interface DesktopStageProps {
   chessModeTrigger?: { mode: 'ai' | 'mate'; nonce: number };
 }
 
-const INITIAL_NOTES = `# Sprint Notes — FloatPlay v0.2.1
+const INITIAL_NOTES = `# Sprint Notes — FloatPlay ${RELEASE.tag}
 
 Try toggling Ghost Mode below (yellow dot or Ctrl+Alt+T),
 then click directly inside these notes and type right through
@@ -33,6 +33,7 @@ the translucent FloatPlay window.
 
 - Borderless 520x180 runner / 376x436 puzzle & chess bar
 - Click-through WS_EX_TRANSPARENT mode leaves focus untouched
+- Starts hidden in tray on Windows boot (toggle in tray menu)
 - Hide to tray (red dot): ~3 MB RAM, 0% idle CPU`;
 
 const INITIAL_TASKS = [
@@ -119,7 +120,7 @@ export const DesktopStage: React.FC<DesktopStageProps> = ({
 
         <h1 className="mt-5 font-display text-3xl font-bold tracking-tight text-[#F0F3FA] sm:text-5xl">
           Four offline mini-games in one borderless{' '}
-          <span className="text-[#2CE5C5]">1.27 MiB</span> floating window.
+          <span className="text-[#2CE5C5]">{RELEASE.sizeLabel}</span> floating window.
         </h1>
 
         <p className="mx-auto mt-4 max-w-2xl text-sm leading-relaxed text-[#A8B4CD] sm:text-base">

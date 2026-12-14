@@ -215,7 +215,7 @@ export const GamesShowcase: React.FC<GamesShowcaseProps> = ({ onLaunchGame }) =>
             </h3>
             <p className="mt-2 text-sm leading-relaxed text-[#A8B4CD]">
               Play against Easy, Med, or Hard AI (backed by a 39-line classical opening book), or
-              solve 100 built-in forced mates (40 M1, 35 M2, 25 M3) using v0.2.1 full play-out mode.
+              solve 100 built-in forced mates (40 M1, 35 M2, 25 M3) using full play-out mode.
               Add up to 500 custom FEN puzzles in{' '}
               <code className="rounded bg-[#151822] px-1 py-0.5 font-mono text-[11px] text-[#F0F3FA]">
                 %APPDATA%\FloatPlay\puzzles.txt
